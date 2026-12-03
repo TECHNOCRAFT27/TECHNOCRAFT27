@@ -1,66 +1,72 @@
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=technocraft27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81235820%3Fu%3D4bab16d07fd417ad033cff192681f9ae5c127e1f%26v%3D4" alt="technocraft27 hero visual" />
+</p>
 
-![image](https://user-images.githubusercontent.com/81235820/142661129-8cd64edb-bdd4-463b-b2c6-8ffab226e7cb.png)
+<p align="center"><b>Vedant khopade</b> · Backend or systems engineer<br/><sub>hello, world best coder 
+I am a website and application developer and designer, UI designer, graphic designer.
+Experience in:-
+UNREAL ENGINE 
+FT STUDIO</sub></p>
 
-# Technocraft27 🚀
+<p align="center"><a href="https://github.com/technocraft27">GitHub</a> · <a href="https://www.youtube.com/channel/UCh2CLlvCAixi-QEtuNClSNA/about">Website</a></p>
 
-Hello! I'm **Technocraft27** 👋, a versatile developer with a passion for building **websites 🌐, games 🎮,** and **apps 📱**. Here’s a bit about my work and expertise:
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-### About Me 💡
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=technocraft27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81235820%3Fu%3D4bab16d07fd417ad033cff192681f9ae5c127e1f%26v%3D4" alt="technocraft27 projects visual" />
+</p>
 
-- I specialize in creating user-friendly **chat applications** and **websites** that work seamlessly across both desktop 🖥️ and mobile devices 📲.
-- My experience spans **game development** in Unreal Engine 4, where I’ve built immersive and interactive experiences.
-- I’ve developed **Caroline**, an AI 🤖 capable of sending messages, searching the web 🔍, and translating text into virtually any language 🌎.
-- With a solid understanding of **UI trends** and **color theory 🎨**, I bring clarity and purpose to each project, ensuring your website or app aligns perfectly with your vision.
+- [MonsoonBharat](https://github.com/TECHNOCRAFT27/MonsoonBharat) · ★ 1 — A Python-based weather visualization project that fetches climate data using APIs and generates inte
+- [footballer-face-recognition](https://github.com/TECHNOCRAFT27/footballer-face-recognition) · ★ 1
+- [floating-waybar](https://github.com/TECHNOCRAFT27/floating-waybar) · ★ 1 — A floating-pill status bar for Omarchy (Quickshell). Drop-in bar plugin for omarchy-shell that detac
+- [css-anination-preview](https://github.com/TECHNOCRAFT27/css-anination-preview) · ★ 0
+- [RoboAnalyzer-based-Online-Competition](https://github.com/TECHNOCRAFT27/RoboAnalyzer-based-Online-Competition) · ★ 0 — Welcome to the first devlog of my robotics and simulation journey using Python and RoboAnalyzer conc
+- [automatescript](https://github.com/TECHNOCRAFT27/automatescript) · ★ 0
 
-I’m committed to helping bring your dream **website, application,** or **game** to life! 🌈✨
+</details>
 
----
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-### Skills & Expertise 🛠️
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=technocraft27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81235820%3Fu%3D4bab16d07fd417ad033cff192681f9ae5c127e1f%26v%3D4" alt="technocraft27 stack visual" />
+</p>
 
-- **Programming & Development:** HTML5, CSS, JavaScript, Python, Unreal Engine
-- **Content Management:** WordPress
-- **Design & Graphics:** Logo design, game design, graphic design, UI/UX customization
-- **Art & Animation Tools:** Photoshop, Blender
-- **Game Studio Experience:** FT Studio
+</details>
 
----
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-### Projects & Experiences 🚧
+<b>30</b> public repositories, <b>3</b> stars, <b>205</b> contributions in the last year, a longest streak of <b>4</b> days and <b>6</b> followers.
 
-**Unreal Engine** 🎮  
-Creating and customizing games with advanced graphics and smooth gameplay.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=technocraft27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81235820%3Fu%3D4bab16d07fd417ad033cff192681f9ae5c127e1f%26v%3D4" alt="technocraft27 stats visual" />
+</p>
 
-**AI Development** 🤖  
-Built Caroline, a AI assistant with advanced search and messaging capabilities.
+</details>
 
-**Full-Stack Web Development** 💻  
-Experience building responsive, interactive websites tailored to user experience and design trends.
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=technocraft27&theme=neon" alt="technocraft27 contribution activity" />
+</p>
 
-### Languages I Know 💻
+</details>
 
-- **Python 🐍**
-- **JavaScript 🌐**
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
----
-![image](https://user-images.githubusercontent.com/81235820/142660188-5e1f1baf-39dd-4f0c-9666-64230a27b501.png)
-### Social Links 🔗
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=technocraft27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81235820%3Fu%3D4bab16d07fd417ad033cff192681f9ae5c127e1f%26v%3D4" alt="technocraft27 social visual" />
+</p>
 
-- [YouTube](https://www.youtube.com/channel/UCh2CLlvCAixi-QEtuNClSNA) 📺
-- [Discord Server](https://discord.gg/PVVJQT5K) 🎉
-- [My Games on Itch.io](https://technocraft27.itch.io/) 🎮
-- [Hacker Earth Profile](https://www.hackerearth.com/@pramilakhopade2908) 💻
-- [SoundCloud Music](https://soundcloud.com/technocraft) 🎶
+</details>
 
----
-
-Thank you for visiting my profile! I look forward to helping bring your ideas to life. 😊🌟
-
----
-
-
-
-
-
+<p align="center"><sub>Vedant khopade · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
